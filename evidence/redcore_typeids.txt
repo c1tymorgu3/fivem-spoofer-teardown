@@ -1,0 +1,22 @@
+# typeId = Jenkins one-at-a-time hash(event name)   (0x140140ed0)
+0x8ADDC19F  onAuthenticationRequest
+0x5BCFA69E  onAuthenticationResponse
+0x35B08E9D  onExchangePublicKey
+0x25509695  onPeerToPeerExchangeReady
+0xC82464CD  onHelloWorld
+0xFBCB2095  onModalError
+0xFE0F341D  onInjectionRequest
+0x626A9299  onResolveImportRequestCL
+0xB4EE02A3  onResolveImportRequestSV
+0x245236D6  onExecuteInjection
+0xE12BA6D6  onInjectionQueuePosition
+0xA5D78C73  onRedirectPacketData
+0x4D1905F5  onChallengeRequest
+0xD6C2D5F8  onChallengeResponse
+0x4D0F1BF9  onClientTamperReport
+0x47236575  onAutoReinjectState
+0x51E65ADE  onProtocolVersionRequest
+0xFCFD96AA  onProtocolVersionAck
+0x30FDBBEE  onServerIdentitySigned
+0x08DA7A75  onLauncherVerifyResult
+0x93094CC3  onSecurityReport

@@ -1,0 +1,14 @@
+# sha256  size  name (sample filename redacted)
+ddc63cda0c9b671219f925b9e4a3b6d610470229b89b8db6251baefdc6abe00e  24773120  sample.exe (original)
+dca725ec7981ec4cbc089316e8f4fd78  (md5)              sample.exe (original)
+5ba28540e77c918d2c500a5c603cdf222c29de19e735da5dacae44de7020c16b  24773120  sample_recovered.exe
+31e6bf47fc94c69a515dda6a88da56140fe032c37b6447017b51a33827cd0f40  24777216  sample_native.exe
+4db2638fef4bafc1162149d387d504063d2162f06e2957d1ebb355427160192e  24773120  sample_origrestored.exe
+1bddd7fa0dca7204a3499f76e4b6ecf24c6e716f721dbe0906f56a6e413e8ec1  24773120  sample_standin.bin
+bbe08f20fd4f7891ff2ea9257f319c35df1e3dfa74feab888a8823b832875d1f  26624     embedded_iqvw64e.sys (cert table truncated)
+357e3306dd4d29b10fd3e6ef2eb68344  (md5)              embedded_iqvw64e.sys (cert table truncated)
+2d162f86e6911b43f693aa6841a3d46a49fabf73  (sha1)     embedded_iqvw64e.sys (cert table truncated)
+4429f32db1cc70567919d7d47b844a91cf1329a6cd116f582305f3b7b60cd60b  34568     embedded_iqvw64e_full.sys
+55db306bc2be3ff71a6b91fd9db051b8  (imphash)         iqvw64e.sys (full)
+0df6a7cd2a03bb9c618787736e7e8434463c7a1e455833c8d7124ba34980e557  128974583 sp_full_themida_dialog.dmp
+0ab5b5b47cdbaba804ea6c33ed8f101e8a51d400354b51fa0ee90a4bc6d6d9a2  129019703 sp_full_fakesvga_internal_exception.dmp

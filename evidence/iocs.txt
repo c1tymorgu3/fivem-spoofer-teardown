@@ -1,0 +1,65 @@
+# network
+51.75.170.122:10001 tcp (plain, no TLS)
+
+# driver / device
+iqvw64e.sys
+iQVW64.SYS
+\Device\Nal
+\DosDevices\Nal
+\??\Nal
+\.\Nal
+iqvw64e.pdb
+HKLM\SYSTEM\CurrentControlSet\Services\<random 10-29 letters>
+
+# redcore strings
+redcore-v2-c2s
+redcore-v2-s2c
+redcore-id-v1
+challenge_secret.bin
+
+# handlers / events
+onHelloWorld
+onExchangePublicKey
+onPeerToPeerExchangeReady
+onProtocolVersionRequest
+onProtocolVersionAck
+onAuthenticationRequest
+onAuthenticationResponse
+onInjectionRequest
+onResolveImportRequestCL
+onResolveImportRequestSV
+onExecuteInjection
+onInjectionQueuePosition
+onRedirectPacketData
+onAutoReinjectState
+onClientTamperReport
+onSecurityReport
+onServerIdentitySigned
+onLauncherVerifyResult
+onChallengeRequest
+onChallengeResponse
+onModalError
+
+# app strings
+ui.spoofer.spoof_mac
+Spoof MAC Address
+ui.spoofer.respoof_serials
+Respoof Serials
+ui.spoofer.unlink_account
+Unlink Account
+Error while spoofing #
+vmDetected
+vmHardened
+vmScore
+vmBrand
+Auto-Reinject
+injection.error.
+
+# environment probes (WinLicense)
+HARDWARE\ACPI\DSDT\VBOX__
+dateinj01.dll
+cmdvrt32.dll
+SbieDll.dll
+
+# av verdict
+Trojan:Win32/Vigorf.A   ThreatID 2147735505
